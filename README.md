@@ -2,16 +2,16 @@
 
 <p align="center">
   BSc in Data Science at <strong>ISCTE – University Institute of Lisbon</strong><br>
-  Starting an MSc in AI · From data to decisions
+  Starting an MSc in AI
 </p>
 
 ---
 
 ## About Me
 
-I'm a Data Science graduate from Lisbon, Portugal. My projects cover the full data science workflow — from data engineering and exploratory analysis to supervised and unsupervised machine learning — with a focus on real-world business problems. Now moving deeper into Artificial Intelligence.
+I'm a Data Science graduate from Lisbon, Portugal. My projects cover the full data science workflow: from data engineering and exploratory analysis to supervised and unsupervised machine learning, with a focus on real-world business problems. Now moving deeper into Artificial Intelligence.
 
-- 🎓 BSc Data Science @ ISCTE – Universidade de Lisboa
+- 🎓 BSc Data Science @ ISCTE – Instituto Universitário de Lisboa
 - 🤖 Starting an MSc in Artificial Intelligence
 - 📍 Lisbon, Portugal
 - 🌐 Open to collaboration and opportunities
