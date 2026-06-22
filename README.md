@@ -1,5 +1,4 @@
 <h1 align="center">Hi, I'm Gonçalo Henriques 👋</h1>
-
 <p align="center">
   BSc in Data Science at <strong>ISCTE – University Institute of Lisbon</strong><br>
   Starting an MSc in AI
@@ -31,7 +30,20 @@ I'm a Data Science graduate from Lisbon, Portugal. My projects cover the full da
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat&logo=xgboost&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat)
+![LightGBM](https://img.shields.io/badge/LightGBM-9C27B0?style=flat)
+
+**NLP**
+
+![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=flat)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat)
+![Sentence--BERT](https://img.shields.io/badge/Sentence--BERT-yellow?style=flat)
+
+**Big Data & Infra**
+
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
 **Databases**
 
@@ -50,10 +62,11 @@ I'm a Data Science graduate from Lisbon, Portugal. My projects cover the full da
 
 | Project | Description | Stack | Grade |
 |---|---|---|---|
-| [🏠 House Segmentation](https://github.com/goncalohenriques0508/House-Segmentation-PCA-Clustering) | Unsupervised segmentation of 4,099 properties using PCA + K-Means, Hierarchical Clustering, and GMM | R · PCA · Clustering | **19/20** |
+| [📈 Inflation Forecasting](https://github.com/Viksom/Inflation-Forecast-Using-Machine-Learning-Models) | End-to-end forecasting pipeline for Portuguese CPI — ARIMA, VAR, CC-VAR vs Ridge, Random Forest, LightGBM. Client: Banco de Portugal | Python · scikit-learn · LightGBM | — |
 | [🎾 Tennis Set Prediction](https://github.com/goncalohenriques0508/Tennis-Set-Prediction-ML-Pipeline) | End-to-end pipeline: MongoDB → SQL → Python (SMOTE, EDA) → R (RF, XGBoost, SVM) to predict match outcomes | MongoDB · SQL · Python · R | **18/20** |
+| [🏠 House Segmentation](https://github.com/goncalohenriques0508/House-Segmentation-PCA-Clustering) | Unsupervised segmentation of 4,099 properties using PCA + K-Means, Hierarchical Clustering, and GMM | R · PCA · Clustering | **19/20** |
 | [📞 Customer Churn Prediction](https://github.com/goncalohenriques0508/Customer-Churn-Prediction) | CRISP-DM classification project for telecom churn — best model: SVM with 83% AUC | Python · R · XGBoost · SVM | **19/20** |
-| [🌍 European Values EDA](https://github.com/goncalohenriques0508/Exploratory-Data-Analysis-European-Values) | Comparative statistical analysis between Portugal and Spain using the European Values Survey | R · Statistics | — |
+| [🔍 Text Mining — Document Ranking](https://github.com/goncalohenriques0508/Text_Mining_Ranking_Documents) | Document ranking system comparing TF-IDF, BM25, LSA, NMF, Word2Vec, and Sentence-BERT | Python · NLP · Sentence-BERT | **19.5/20** |
 
 ---
 
